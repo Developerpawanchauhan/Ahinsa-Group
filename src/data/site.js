@@ -701,6 +701,9 @@ export const PROJECT_DETAILS = {
     totalArea: '',
     possession: 'On Request',
     priceRange: 'On Request',
+    // Hero background: "Welcome to THE PRIDE" (youtu.be/pB3NUUFok9I). The
+    // image below is its poster while it loads.
+    videoEmbed: 'https://www.youtube.com/embed/pB3NUUFok9I',
     hero: '/images/projects/green-valley-residency/the-pride.jpg',
     overviewImage: '/images/projects/green-valley-residency/the-pride.jpg',
     gallery: [],
