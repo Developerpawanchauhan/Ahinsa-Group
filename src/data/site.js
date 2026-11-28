@@ -704,6 +704,12 @@ export const PROJECT_DETAILS = {
     // Hero background: "Welcome to THE PRIDE" (youtu.be/pB3NUUFok9I). The
     // image below is its poster while it loads.
     videoEmbed: 'https://www.youtube.com/embed/pB3NUUFok9I',
+    // Played inside "A closer look", in their own row.
+    galleryVideos: [
+      { src: 'https://www.youtube.com/embed/TvCwvbOo-Fo', title: 'Bhoomi Poojan &', accent: 'Grand Launching' },
+      { src: 'https://www.youtube.com/embed/pB3NUUFok9I', title: 'Welcome to', accent: 'THE PRIDE' },
+      { src: 'https://www.youtube.com/embed/pa5TRKimz14', title: 'Launching', accent: 'Video' },
+    ],
     hero: '/images/projects/green-valley-residency/the-pride.jpg',
     overviewImage: '/images/projects/green-valley-residency/the-pride.jpg',
     gallery: [],
