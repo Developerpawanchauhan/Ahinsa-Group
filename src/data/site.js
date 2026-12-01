@@ -706,7 +706,7 @@ export const PROJECT_DETAILS = {
     videoEmbed: 'https://www.youtube.com/embed/pB3NUUFok9I',
     // Played inside "A closer look", in their own row.
     galleryVideos: [
-      { src: 'https://www.youtube.com/embed/TvCwvbOo-Fo', title: 'Bhoomi Poojan &', accent: 'Grand Launching' },
+      { src: 'https://www.youtube.com/embed/6V83VUfVXFQ', title: 'Bhoomi Poojan &', accent: 'Grand Launching' },
       { src: 'https://www.youtube.com/embed/pB3NUUFok9I', title: 'Welcome to', accent: 'THE PRIDE' },
       { src: 'https://www.youtube.com/embed/pa5TRKimz14', title: 'Launching', accent: 'Video' },
     ],
