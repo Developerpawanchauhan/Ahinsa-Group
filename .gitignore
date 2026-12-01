@@ -9,3 +9,9 @@ brochure-source/
 PXL_*
 *.heic
 *.HEIC
+
+# Camera originals and video stills dropped into an event folder. The site
+# uses resized copies (img01.jpg ...); the originals are tens of MB each.
+DSC*.JPG
+DSC*.jpg
+vlcsnap-*
