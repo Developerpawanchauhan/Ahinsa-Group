@@ -708,7 +708,7 @@ export const PROJECT_DETAILS = {
     galleryVideos: [
       { src: 'https://www.youtube.com/embed/6V83VUfVXFQ', title: 'Bhoomi Poojan &', accent: 'Grand Launching' },
       { src: 'https://www.youtube.com/embed/pB3NUUFok9I', title: 'Welcome to', accent: 'THE PRIDE' },
-      { src: 'https://www.youtube.com/embed/pa5TRKimz14', title: 'Launching', accent: 'Video' },
+      { src: 'https://www.youtube.com/embed/h-1E-6QqAEw', title: 'Township', accent: 'Walkthrough' },
     ],
     hero: '/images/projects/green-valley-residency/the-pride.jpg',
     overviewImage: '/images/projects/green-valley-residency/the-pride.jpg',
