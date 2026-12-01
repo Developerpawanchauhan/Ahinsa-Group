@@ -2241,6 +2241,24 @@ export const AWARDS = [
     image: '/images/awards/2026/ieea-dubai-excellence-award.jpg',
     description: 'Honoured with the Excellence Award at the International Eminence Excellence Awards & Summit (IEEA) 2026 in Dubai, presented by IN2Future at the Seven Seas Hotel, Al Qusais.',
   },
+  {
+    year: '2026',
+    date: 'November 2026',
+    title: 'Pre-Republic Day Parade Camp 2026 Honour',
+    awardedBy: 'NSS Regional Directorate (U.P. - U.K.) Lucknow, Ministry of Youth Affairs & Sports, Government of India',
+    category: 'Chief Speaker Honour',
+    image: '/images/awards/2026/nss-pre-republic-day-parade-camp-2026.jpg',
+    description: 'Felicitated as Chief Speaker at the Pre-Republic Day Parade Camp (Central Zone) 2026 of the National Service Scheme, held with Dr. Bhimrao Ambedkar University, Agra, from 21 to 30 November 2026.',
+  },
+  {
+    year: '2026',
+    date: 'November 2026',
+    title: 'Police Commissionerate Agra Foundation Day Honour',
+    awardedBy: 'Police Commissionerate, Agra',
+    category: 'Civic Recognition',
+    image: '/images/awards/2026/agra-police-commissionerate-foundation-day-2026.jpg',
+    description: 'Honoured by the Police Commissionerate, Agra at its Foundation Day (Sthapna Diwas) celebrations in November 2026.',
+  },
 ]
 
 // =============================================================

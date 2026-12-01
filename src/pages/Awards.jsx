@@ -21,8 +21,10 @@ export default function Awards() {
   // Sort awards within each year by date (descending - newest first)
   Object.keys(byYear).forEach(year => {
     byYear[year].sort((a, b) => {
-      const dateA = new Date(a.date)
-      const dateB = new Date(b.date)
+      // A month-only date ("November 2026") reads as the 1st, in every browser.
+      const toDate = (s) => { const d = new Date(s); return isNaN(d) ? new Date(`1 ${s}`) : d }
+      const dateA = toDate(a.date)
+      const dateB = toDate(b.date)
       return dateB - dateA
     })
   })
