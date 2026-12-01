@@ -6,11 +6,28 @@ import Reveal from '../components/Reveal'
 import { AWARDS } from '../data/site'
 import { PAGE_META } from '../data/seo'
 import usePageMeta from '../hooks/usePageMeta'
+import { useEffect, useState } from 'react'
+
+// The awards the featured section turns through, in order (by title in AWARDS).
+const FEATURED_TITLES = [
+  'International Eminence Excellence Award 2026',
+  'Real Estate Excellence Award',
+  'Excellence in Real Estate',
+  'Viksit Uttar Pradesh Conclave 2026 Honour',
+  'Agra Police Pride Felicitation (Special Guest / Supporter Honour)',
+]
 
 export default function Awards() {
   usePageMeta(PAGE_META.awards)
-  // The featured section: the IEEA Dubai award, October 2026.
-  const featuredAward = AWARDS.find(a => a.title === 'International Eminence Excellence Award 2026') || AWARDS[0];
+  // The featured section: a slideshow of these awards, one every 3 seconds.
+  const featuredAwards = FEATURED_TITLES.map(t => AWARDS.find(a => a.title === t)).filter(Boolean)
+  const [slide, setSlide] = useState(0)
+  const [paused, setPaused] = useState(false)
+  useEffect(() => {
+    if (paused || featuredAwards.length < 2) return
+    const timer = setInterval(() => setSlide(s => (s + 1) % featuredAwards.length), 3000)
+    return () => clearInterval(timer)
+  }, [paused, featuredAwards.length])
 
   const byYear = AWARDS.reduce((acc, a) => {
     acc[a.year] = acc[a.year] || []
@@ -58,26 +75,69 @@ export default function Awards() {
         </div>
       </section>
 
-      {featuredAward && (
-        <section className="bg-page-alt border-y border-soft py-16">
+      {featuredAwards.length > 0 && (
+        <section
+          className="bg-page-alt border-y border-soft py-16"
+          aria-roledescription="carousel"
+          aria-label="Featured awards"
+          onMouseEnter={() => setPaused(true)}
+          onMouseLeave={() => setPaused(false)}
+          onFocus={() => setPaused(true)}
+          onBlur={() => setPaused(false)}
+        >
           <div className="container-x grid lg:grid-cols-2 gap-12 items-center">
+            {/* Every slide sits in the same grid cell and fades in turn, so the
+                section keeps the height of its tallest slide and never jumps. */}
             <Reveal>
-              <div className="img-zoom aspect-[4/3] overflow-hidden">
-                <img src={featuredAward.image} alt={featuredAward.title} className="w-full h-full object-cover" />
+              <div className="grid aspect-[4/3] overflow-hidden">
+                {featuredAwards.map((a, i) => (
+                  <img
+                    key={a.title}
+                    src={a.image}
+                    alt={i === slide ? a.title : ''}
+                    aria-hidden={i !== slide}
+                    loading={i === 0 ? 'eager' : 'lazy'}
+                    className={`[grid-area:1/1] w-full h-full object-cover transition-all duration-700 motion-reduce:transition-none ${i === slide ? 'opacity-100 scale-100' : 'opacity-0 scale-105'}`}
+                  />
+                ))}
               </div>
             </Reveal>
             <Reveal delay={0.1}>
-              <p className="eyebrow">Featured Award &middot; {featuredAward.year}</p>
-              <h2 className="heading-serif text-fg text-3xl md:text-5xl mt-5">{featuredAward.title}</h2>
-              <p className="text-gold-700 dark:text-gold-500 uppercase tracking-[0.25em] text-xs mt-4">
-                {featuredAward.awardedBy}
-              </p>
-              <div className="gold-divider mx-0 my-6" />
-              <p className="text-fg-muted leading-relaxed">{featuredAward.description}</p>
-              <div className="inline-flex items-center gap-3 mt-6 px-4 py-2 border border-gold-500/30 text-gold-700 dark:text-gold-500 text-xs uppercase tracking-[0.2em]">
-                <Trophy className="w-4 h-4" />
-                {featuredAward.category}
+              <div className="grid" aria-live={paused ? 'polite' : 'off'}>
+                {featuredAwards.map((a, i) => (
+                  <div
+                    key={a.title}
+                    aria-hidden={i !== slide}
+                    className={`[grid-area:1/1] transition-all duration-700 motion-reduce:transition-none ${i === slide ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-3 pointer-events-none'}`}
+                  >
+                    <p className="eyebrow">Featured Award &middot; {a.year}</p>
+                    <h2 className="heading-serif text-fg text-3xl md:text-5xl mt-5">{a.title}</h2>
+                    <p className="text-gold-700 dark:text-gold-500 uppercase tracking-[0.25em] text-xs mt-4">
+                      {a.awardedBy}
+                    </p>
+                    <div className="gold-divider mx-0 my-6" />
+                    <p className="text-fg-muted leading-relaxed">{a.description}</p>
+                    <div className="inline-flex items-center gap-3 mt-6 px-4 py-2 border border-gold-500/30 text-gold-700 dark:text-gold-500 text-xs uppercase tracking-[0.2em]">
+                      <Trophy className="w-4 h-4" />
+                      {a.category}
+                    </div>
+                  </div>
+                ))}
               </div>
+              {featuredAwards.length > 1 && (
+                <div className="flex items-center gap-2 mt-8">
+                  {featuredAwards.map((a, i) => (
+                    <button
+                      key={a.title}
+                      type="button"
+                      onClick={() => setSlide(i)}
+                      aria-label={`Show ${a.title}`}
+                      aria-current={i === slide}
+                      className={`h-1.5 rounded-full transition-all duration-500 ${i === slide ? 'w-8 bg-gold-500' : 'w-3 bg-gold-500/30 hover:bg-gold-500/60'}`}
+                    />
+                  ))}
+                </div>
+              )}
             </Reveal>
           </div>
         </section>
