@@ -42,7 +42,7 @@ export default function About() {
           breadcrumb="About Us"
           videoId="0iQBNcUJ2I0"
           videoStart={5}
-          image="/images/about/hero-about.jpg"
+          image="/images/about/hero-team.jpg"
         />
       </div>
 

@@ -39,7 +39,7 @@ export default function Management() {
           subtitle="The leadership shaping the vision and direction of Ahinsa Group."
           breadcrumb="About / Management"
           videoId="PxkPw2srud4"
-          image="/images/about/hero-about.jpg"
+          image="/images/about/hero-team.jpg"
         />
       </div>
 
