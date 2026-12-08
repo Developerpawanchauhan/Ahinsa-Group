@@ -1902,6 +1902,7 @@ export const MILESTONES = [
   { month: 'Nov', year: '2025', title: 'Ahinsa Green Valley Orchid', text: 'Introduced Green Valley Orchid at Kuberpur, Agra \u2014 a thoughtfully designed residential destination offering premium plots in a nature-integrated setting with excellent connectivity.' },
   { month: 'Jan', year: '2026', title: 'Ahinsa The Grand Green Valley \u2014 Inauguration', text: 'Inaugurated Ahinsa The Grand Green Valley on Fatehabad Road, Agra \u2014 the township\u2019s completed infrastructure, entrance gate and landscaped commons formally opened to residents.' },
   { month: 'Jul', year: '2026', title: 'Ahinsa Office, Gwalior \u2014 Inauguration', text: 'Inaugurated the Ahinsa Office in Gwalior, Madhya Pradesh \u2014 marking the group\u2019s expansion beyond Uttar Pradesh with a centrally located mixed-use landmark pairing street-facing retail with upper-floor office suites.' },
+  { month: 'Nov', year: '2026', title: 'THE PRIDE \u2014 Ahinsa Green Valley Residency', text: 'Performed the Bhoomi Poojan and grand launch of THE PRIDE \u2014 Ahinsa Green Valley Residency at Dharera, Etmadpur, Agra \u2014 a traditional havan and poojan on site, followed by a launch celebration with our families, partners and team.' },
 ]
 
 
