@@ -47,7 +47,7 @@ export default function Events() {
         title="Events"
         subtitle="Launches, openings, customer celebrations and industry moments at Ahinsa."
         breadcrumb="Media / Events"
-        image="/images/Events/hero.jpg"
+        image="/images/Events/hero-diwali-2026.jpg"
       />
 
       <section className="section-pad bg-page-soft border-y border-soft">
