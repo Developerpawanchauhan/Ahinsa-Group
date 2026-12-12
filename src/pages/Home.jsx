@@ -55,7 +55,7 @@ const PROPERTY_CATEGORIES = [
   },
   {
     label: 'Plots',
-    image: '/images/projects/green-valley-empire/site-05.jpg',
+    image: '/images/projects/green-valley-empire/site-04.jpg',
     count: availableOf('Residential Plots', 'Commercial Plots'),
     text: 'Vaastu-friendly residential & commercial plots, ready for registry.',
   },

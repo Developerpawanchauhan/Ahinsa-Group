@@ -273,7 +273,6 @@ export const PROJECT_DETAILS = {
     galleryVideos: [
       'https://www.youtube.com/embed/wEjzx8p6eGA',
       'https://www.youtube.com/embed/VdEv4GQjEBE',
-      'https://www.youtube.com/embed/XcofmLOzp0k',
       // The hero's own video, last.
       'https://www.youtube.com/embed/MRN5CEBla64',
     ],
@@ -332,11 +331,6 @@ export const PROJECT_DETAILS = {
           '/images/projects/grand-green-valley/richvilla8.jpeg',
           '/images/projects/grand-green-valley/oct26-14.jpg',
           '/images/projects/grand-green-valley/oct26-15.jpg',
-        ],
-      },
-      {
-        label: 'Villa Interiors',
-        images: [
           '/images/projects/grand-green-valley/oct26-16.jpg',
           '/images/projects/grand-green-valley/oct26-17.jpg',
           '/images/projects/grand-green-valley/oct26-18.jpg',
@@ -819,7 +813,6 @@ export const PROJECT_DETAILS = {
     // Played inside "A closer look", each in its own player. YouTube links only.
     galleryVideos: [
       'https://www.youtube.com/embed/j6qEkYoPBeE',
-      'https://www.youtube.com/embed/DW8b84zmq08',
     ],
     hero: '/images/home/hero/slide-3.jpg',
     overviewImage: '/images/projects/green-valley-empire/rich-villa.jpg',
@@ -844,7 +837,6 @@ export const PROJECT_DETAILS = {
       '/images/projects/green-valley-empire/site-02.jpg',
       '/images/projects/green-valley-empire/site-03.jpg',
       '/images/projects/green-valley-empire/site-04.jpg',
-      '/images/projects/green-valley-empire/site-05.jpg',
       '/images/projects/green-valley-empire/site-06.jpg',
       '/images/projects/green-valley-empire/site-07.jpg',
       '/images/projects/green-valley-empire/site-08.jpg',
@@ -876,9 +868,6 @@ export const PROJECT_DETAILS = {
         images: [
           '/images/projects/green-valley-empire/kidszone.jpg',
           '/images/projects/green-valley-empire/site-06.jpg',
-          // Was in "Township Views" until that group came off this page, then
-          // only in the overview slideshow until that went renders-only.
-          '/images/projects/green-valley-empire/site-05.jpg',
           '/images/projects/green-valley-empire/oct26-16.jpg',
         ],
       },
@@ -1916,7 +1905,7 @@ export const MANAGEMENT = [
     role: 'Chairman',
     image: '/images/Team/rohit-jain-office.jpg',
     // Shown under the photo on the Management page.
-    video: 'https://www.youtube.com/embed/PxkPw2srud4',
+    video: 'https://www.youtube.com/embed/vN-APueLZ4E',
     // His full profile — a "Read … Story" button on the Management page.
     article: '/rohit-jain/',
     short:
@@ -2399,23 +2388,6 @@ export const EVENTS = [
     ],
     excerpt:
       'A devotional evening with Kirti Kishori Ji, hosted for our residents, customers and well-wishers.',
-  },
-  {
-    date: 'November 21, 2025',
-    title: 'Launching New Office — RRR InfraZone PVT LTD',
-    location: 'Ahinsa Green Valley Empire, Agra',
-    type: 'Pujan',
-    images: [
-      '/images/Events/2025-11-21 - empire-office/img1.png',
-      '/images/Events/2025-11-21 - empire-office/img2.jpg',
-      '/images/Events/2025-11-21 - empire-office/img3.JPG',
-      '/images/Events/2025-11-21 - empire-office/img4.jpg',
-      '/images/Events/2025-11-21 - empire-office/img5.jpg',
-      '/images/Events/2025-11-21 - empire-office/img6.JPG',
-      '/images/Events/2025-11-21 - empire-office/img7.jpg',
-    ],
-    excerpt:
-      'Pujan ceremony for the new RRR InfraZone Pvt Ltd office at Ahinsa Green Valley Empire.',
   },
   {
     date: 'September 28, 2025',
